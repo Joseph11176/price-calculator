@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Item Price Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="form-box">
+    <label>Calculation Type</label>
+    <select id="calculationType" onchange="changeCalculationType()">
+        <option value="weight">Weight (kg)</option>
+        <option value="piece">Piece</option>
+        <option value="deduct">Deduct</option>
+    </select>
+
+    <label>Item Name</label>
+    <input type="text" id="itemName" placeholder="Example: Apple" />
+
+    <div id="weightInputBox">
+        <label>Weight (kg)</label>
+        <input type="number" id="itemWeight" placeholder="Example: 2.5" step="0.01" />
+
+        <label>Price per kg (RM)</label>
+        <input type="number" id="itemPricePerKg" placeholder="Example: 6.90" step="0.01" />
+    </div>
+
+    <div id="pieceInputBox" style="display: none;">
+        <label>Quantity (piece)</label>
+        <input type="number" id="itemPiece" placeholder="Example: 10" step="1" />
+
+        <label>Price per piece (RM)</label>
+        <input type="number" id="itemPricePerPiece" placeholder="Example: 1.50" step="0.01" />
+    </div>
+
+    <div id="DeductInputBox" style="display: none;">
+        <label>Price (RM)</label>
+        <input type="number" id="itemPriceDeduct" placeholder="Example: 100" step="0" />
+    </div>
+
+    <button onclick="addItem()">Add Item</button>
+    </div>
+
+    <h2>Item List</h2>
+
+    <table>
+        <thead>
+            <tr>
+            <th>No.</th>
+            <th>Item Name</th>
+            <th>Quantity</th>
+            <th>Unit Price (RM)</th>
+            <th>Total (RM)</th>
+            <th class="action-column">Action</th>
+            </tr>
+        </thead>
+    <tbody id="itemTableBody">
+    </tbody>
+    </table>
+
+    <div class="total-box">
+      <h2>Total: RM <span id="grandTotal">0.00</span></h2>
+    </div>
+
+    <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

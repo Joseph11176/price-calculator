@@ -1,0 +1,112 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+.form-box {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+}
+
+.total-box {
+  margin-top: 20px;
+  text-align: right;
+  font-size: 20px;
+}
+
+.print-btn {
+  margin-top: 20px;
+  width: 100%;
+  background-color: #28a745;
+}
+
+.print-btn:hover {
+  background-color: #1e7e34;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  padding: 7px 10px;
+}
+
+.delete-btn:hover {
+  background-color: #b02a37;
+}
+
+@media print {
+  .form-box,
+  .print-btn,
+  .action-column{
+    display: none;
+  }
+
+  body {
+    background-color: white;
+  }
+
+  .container {
+    box-shadow: none;
+  }
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
